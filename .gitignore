@@ -1,0 +1,19 @@
+# Eclipse workspace metadata
+.metadata/
+.recommenders/
+.apt_generated/
+*.tmp
+*.bak
+*.swp
+
+# Compiled Java output
+bin/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# OS generated files
+.DS_Store
+Thumbs.db
